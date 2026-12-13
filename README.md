@@ -48,6 +48,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | 15 | Averages and Ages | [Watch](https://www.youtube.com/watch?v=cp7EEs7S9no&list=PLZif7ebU9jPM&index=13&pp=iAQB) | 01:26:20 | Completed 
 
 </details>
+
 #####
 
 <details >
@@ -79,5 +80,3 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 
 </details>
-
-#####
