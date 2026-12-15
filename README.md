@@ -78,6 +78,9 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | Lecture | Topic | Link | Duration | Status |
 |:---:|---|---|---|---|
 | 01 | Basics and Process Management | [Watch](https://www.youtube.com/live/_yYxoqsEGo0?si=ZAp3XdPEOoJBkxJO) | 01:40:21 | Completed
+| 02 | CPU Scheduling Algorithms | [Watch](https://www.youtube.com/watch?v=JD9Q8jWW6iM&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=6&pp=iAQB) | 01:49:22 | Completed
+
+<!-- | 00 | Topic | [Watch]() | 00:00:00 | Completed-->
 
 
 </details>
