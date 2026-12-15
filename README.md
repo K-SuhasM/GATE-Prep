@@ -87,7 +87,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details open>
+<details>
 <summary>Computer Organization & Architecture</summary>
 
 | Lecture | Topic | Link | Duration | Status |
