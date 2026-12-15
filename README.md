@@ -87,9 +87,10 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details>
+<details open>
 <summary>Computer Organization & Architecture</summary>
 
 | Lecture | Topic | Link | Duration | Status |
 |:---:|---|---|---|---|
 | 01 | Basics and CPU Registers | [Watch](https://www.youtube.com/watch?v=js8aA0OAqDk&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=10&pp=iAQB) | 01:37:24 | Completed
+| 02 | Cache Memory | [Watch](https://www.youtube.com/watch?v=ISfo8pGCpe0&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=9&pp=iAQB) | 01:41:31 | Completed
