@@ -72,7 +72,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details open>
+<details>
 <summary>Operating Systems</summary>
 
 | Lecture | Topic | Link | Duration | Status |
