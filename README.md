@@ -72,13 +72,14 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details>
+<details open>
 <summary>Operating Systems</summary>
 
 | Lecture | Topic | Link | Duration | Status |
 |:---:|---|---|---|---|
 | 01 | Basics and Process Management | [Watch](https://www.youtube.com/live/_yYxoqsEGo0?si=ZAp3XdPEOoJBkxJO) | 01:40:21 | Completed
 | 02 | CPU Scheduling Algorithms | [Watch](https://www.youtube.com/watch?v=JD9Q8jWW6iM&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=6&pp=iAQB) | 01:49:22 | Completed
+| 03 | Process Synchronization & Semaphores | [Watch](https://www.youtube.com/watch?v=K71pRtq7aB4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=5&pp=iAQB) | 01:57:21 | Completed
 
 <!-- | 00 | Topic | [Watch]() | 00:00:00 | Completed-->
 
