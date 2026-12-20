@@ -80,6 +80,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | 01 | Basics and Process Management | [Watch](https://www.youtube.com/live/_yYxoqsEGo0?si=ZAp3XdPEOoJBkxJO) | 01:40:21 | Completed
 | 02 | CPU Scheduling Algorithms | [Watch](https://www.youtube.com/watch?v=JD9Q8jWW6iM&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=6&pp=iAQB) | 01:49:22 | Completed
 | 03 | Process Synchronization & Semaphores | [Watch](https://www.youtube.com/watch?v=K71pRtq7aB4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=5&pp=iAQB) | 01:57:21 | Completed
+| 04 | Deadlock & Banker's Algorithm | [Watch](https://www.youtube.com/watch?v=-_oQS2ACtY4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=4&pp=iAQB) | 01:51:57 | Completed
 
 <!-- | 00 | Topic | [Watch]() | 00:00:00 | Completed-->
 
@@ -88,10 +89,11 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details>
+<details >
 <summary>Computer Organization & Architecture</summary>
 
 | Lecture | Topic | Link | Duration | Status |
 |:---:|---|---|---|---|
 | 01 | Basics and CPU Registers | [Watch](https://www.youtube.com/watch?v=js8aA0OAqDk&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=10&pp=iAQB) | 01:37:24 | Completed
 | 02 | Cache Memory | [Watch](https://www.youtube.com/watch?v=ISfo8pGCpe0&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=9&pp=iAQB) | 01:41:31 | Completed
+| 03 | Cache Mapping Part 01 | [Watch](https://www.youtube.com/watch?v=2__ztBUEkkw&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=8&pp=iAQB) | 01:45:25 | Completed
