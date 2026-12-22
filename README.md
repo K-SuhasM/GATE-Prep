@@ -72,7 +72,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details >
+<details open>
 <summary>Operating Systems</summary>
 
 | Lecture | Topic | Link | Duration | Status |
@@ -82,6 +82,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | 03 | Process Synchronization & Semaphores | [Watch](https://www.youtube.com/watch?v=K71pRtq7aB4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=5&pp=iAQB) | 01:57:21 | Completed
 | 04 | Deadlock & Banker's Algorithm | [Watch](https://www.youtube.com/watch?v=-_oQS2ACtY4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=4&pp=iAQB) | 01:51:57 | Completed
 | 05 | Memory Management and Paging | [Watch](https://www.youtube.com/watch?v=uVzaPlD69Y4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=3&pp=iAQB) | 01:22:45 | Completed
+| 06 | Virtual Memory and Multilevel Paging  | [Watch](https://www.youtube.com/watch?v=hoBLxlcxhXs&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=2&pp=iAQB) | 01:55:11 | Completed
 
 <!-- | 00 | Topic | [Watch]() | 00:00:00 | Completed-->
 
