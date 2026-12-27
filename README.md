@@ -83,6 +83,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | 04 | Deadlock & Banker's Algorithm | [Watch](https://www.youtube.com/watch?v=-_oQS2ACtY4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=4&pp=iAQB) | 01:51:57 | Completed
 | 05 | Memory Management and Paging | [Watch](https://www.youtube.com/watch?v=uVzaPlD69Y4&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=3&pp=iAQB) | 01:22:45 | Completed
 | 06 | Virtual Memory and Multilevel Paging  | [Watch](https://www.youtube.com/watch?v=hoBLxlcxhXs&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=2&pp=iAQB) | 01:55:11 | Completed
+| 07 | Page Replacement Algorithms, File System & Disk Scheduling  | [Watch](https://www.youtube.com/watch?v=Ak1a0MnvTH0&list=PL3eEXnCBViH8VzPps-6bxQUhwZ0MnYqTT&index=1&pp=iAQB) | 01:58:14 | Completed
 
 <!-- | 00 | Topic | [Watch]() | 00:00:00 | Completed-->
 
