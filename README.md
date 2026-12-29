@@ -72,7 +72,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details open>
+<details>
 <summary>Operating Systems</summary>
 
 | Lecture | Topic | Link | Duration | Status |
@@ -92,7 +92,7 @@ Archive of all the lectures I watched throughout my GATE preperation.
 
 #####
 
-<details>
+<details open>
 <summary>Computer Organization & Architecture</summary>
 
 | Lecture | Topic | Link | Duration | Status |
@@ -101,3 +101,4 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | 02 | Cache Memory | [Watch](https://www.youtube.com/watch?v=ISfo8pGCpe0&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=9&pp=iAQB) | 01:41:31 | Completed
 | 03 | Cache Mapping Part 01 | [Watch](https://www.youtube.com/watch?v=2__ztBUEkkw&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=8&pp=iAQB) | 01:45:25 | Completed
 | 04 | Cache Mapping Part 02 | [Watch](https://www.youtube.com/watch?v=fOqYRaawTUs&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=7&pp=iAQB) | 01:52:20 | Completed
+| 05 | Pipeline Processing | [Watch](https://www.youtube.com/watch?v=XN8upbvUxCQ&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=6&pp=iAQB) | 01:56:33 | Completed
