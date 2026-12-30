@@ -102,3 +102,6 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | 03 | Cache Mapping Part 01 | [Watch](https://www.youtube.com/watch?v=2__ztBUEkkw&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=8&pp=iAQB) | 01:45:25 | Completed
 | 04 | Cache Mapping Part 02 | [Watch](https://www.youtube.com/watch?v=fOqYRaawTUs&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=7&pp=iAQB) | 01:52:20 | Completed
 | 05 | Pipeline Processing | [Watch](https://www.youtube.com/watch?v=XN8upbvUxCQ&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=6&pp=iAQB) | 01:56:33 | Completed
+| 06 | Pipeline Processing & Floating Point Representation | [Watch](https://www.youtube.com/watch?v=zFDJYWdahI0&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=5&pp=iAQB) | 01:43:00 | Completed
+
+
