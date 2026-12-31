@@ -105,5 +105,6 @@ Archive of all the lectures I watched throughout my GATE preperation.
 | 06 | Pipeline Processing & Floating Point Representation | [Watch](https://www.youtube.com/watch?v=zFDJYWdahI0&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=5&pp=iAQB) | 01:43:00 | Completed
 | 07 | Instructions & Addressing Modes | [Watch](https://www.youtube.com/watch?v=CGOHx9jNUPM&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=4&pp=iAQB) | 01:46:04 | Completed
 | 08 | CPU & Control Unit | [Watch](https://www.youtube.com/watch?v=ijShHmA8nDU&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=3&pp=iAQB) | 01:32:40 | Completed
+| 09 | IO Organization | [Watch](https://www.youtube.com/watch?v=3PH9_SB-1p8&list=PL3eEXnCBViH87OmcXOZYS40CqjWYeT1S3&index=2&pp=iAQB) | 01:36:32 | Completed
 
 
